@@ -16,9 +16,7 @@
 # limitations under the License.
 
 require "fileutils" unless defined?(FileUtils)
-require "pathname" unless defined?(Pathname)
 require "json" unless defined?(JSON)
-require "cgi" unless defined?(CGI)
 require "kitchen/util"
 
 require_relative "chef/policyfile"
@@ -37,7 +35,7 @@ end
 begin
   require "chef-config/config"
   require "chef-config/workstation_config_loader"
-rescue LoadError # rubocop:disable Lint/HandleExceptions
+rescue LoadError
   # This space left intentionally blank.
 end
 

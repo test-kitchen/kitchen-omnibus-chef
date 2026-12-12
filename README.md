@@ -23,6 +23,8 @@ This Test Kitchen plugin provides provisioners that automatically download and i
 
 ## Installation
 
+The host running Test Kitchen requires Ruby 4.0 or later.
+
 **Note:** This gem ships as part of Chef Workstation. If you're using Chef Workstation, no additional installation is necessary.
 
 For standalone installation, add this line to your Gemfile:
