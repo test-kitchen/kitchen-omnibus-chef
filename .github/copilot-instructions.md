@@ -183,7 +183,7 @@ All paths are auto-calculated if not specified:
 
 ### Code Style Standards
 
-- **Ruby Version**: Requires Ruby >= 3.1
+- **Ruby Version**: Requires Ruby >= 4.0 on the Test Kitchen host
 - **Style Guide**: Uses Cookstyle/ChefStyle (see `.rubocop.yml`)
 - **Test Framework**: Minitest for unit tests
 - **Coverage**: RuboCop excludes `spec/**/*` from linting

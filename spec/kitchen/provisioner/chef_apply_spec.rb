@@ -123,7 +123,7 @@ describe Kitchen::Provisioner::ChefApply do
 
       _(sandbox_path("dna.json").file?).must_equal true
       _(JSON.parse(IO.read(sandbox_path("dna.json")))).must_equal(
-        "chef" => "apply", "run_list" => %w{recipe1 recipe2}
+        { "chef" => "apply", "run_list" => %w{recipe1 recipe2} }
       )
     end
 
